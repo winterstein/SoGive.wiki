@@ -4,7 +4,9 @@ You will need a license to use this -- **please contact us**. As part of our mis
 
 ## Endpoints 
 
-Authentication is *not* needed for getting data :) It is needed if you wish to post updates to the database (talk to us if that's the case).
+Authentication is *not* needed for getting data :) 
+
+It is needed if you wish to post updates to the database (talk to us if that's the case).
 
 ### Search 
 
@@ -18,4 +20,4 @@ e.g. `https://app.sogive.org/charity/oxfam.json`
 
 ## Help / Support
 
-Yes this documentation is a little light. But feel free to contact `daniel` at `good-loop.com` for help.
+Yes this documentation is a little light. But feel free to email `daniel` at `good-loop.com` for help.
